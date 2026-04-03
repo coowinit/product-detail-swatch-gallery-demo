@@ -1,0 +1,236 @@
+:root {
+  --brand: #e95420;
+  --brand-shadow: rgba(233, 84, 32, 0.18);
+  --text: #111827;
+  --muted: #6b7280;
+  --line: #e5e7eb;
+  --soft: #f8fafc;
+  --card-shadow: 0 12px 30px rgba(17, 24, 39, 0.06);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--text);
+  background: linear-gradient(180deg, #fff 0%, #f6f7f9 100%);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.page-shell {
+  min-height: 100vh;
+}
+
+.product-page {
+  max-width: 1200px;
+}
+
+.gallery-card {
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: var(--card-shadow);
+}
+
+.gallery-stage {
+  background: #fff;
+}
+
+.product-main-swiper .swiper-slide {
+  background: #fff;
+}
+
+.main-image-link {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.main-image-wrap {
+  aspect-ratio: 4 / 3;
+  background: #fff;
+}
+
+.main-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.product-main-swiper .swiper-button-prev,
+.product-main-swiper .swiper-button-next {
+  width: 46px;
+  height: 46px;
+  background: rgba(255, 255, 255, 0.94);
+  border-radius: 999px;
+  border: 1px solid rgba(17, 24, 39, 0.08);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+.product-main-swiper .swiper-button-prev::after,
+.product-main-swiper .swiper-button-next::after {
+  font-size: 16px;
+  font-weight: 800;
+  color: #111;
+}
+
+.product-main-swiper .swiper-button-disabled {
+  pointer-events: auto;
+}
+
+.thumbs-wrap {
+  padding: 14px;
+  border-top: 1px solid var(--line);
+  background: #fff;
+}
+
+.product-thumbs-swiper .swiper-slide {
+  opacity: 0.72;
+  transition: opacity 0.2s ease;
+}
+
+.product-thumbs-swiper .swiper-slide-thumb-active {
+  opacity: 1;
+}
+
+.thumb-box {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  overflow: hidden;
+  aspect-ratio: 1 / 1;
+  background: #fff;
+}
+
+.thumb-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  cursor: pointer;
+}
+
+.product-thumbs-swiper .swiper-slide-thumb-active .thumb-box {
+  border-color: var(--brand);
+  box-shadow: 0 0 0 3px var(--brand-shadow);
+}
+
+.summary-badges .badge {
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--line);
+}
+
+.product-title {
+  line-height: 1.25;
+}
+
+.product-intro {
+  color: var(--muted);
+  font-size: 1.03rem;
+}
+
+.feature-panel,
+.integration-notes {
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 1.25rem;
+}
+
+.feature-list,
+.usage-list {
+  padding-left: 1.2rem;
+  color: var(--muted);
+}
+
+.feature-list li,
+.usage-list li {
+  margin-bottom: 0.55rem;
+}
+
+.selected-color-name {
+  color: var(--brand);
+}
+
+.swatch-helper {
+  color: var(--muted);
+}
+
+.swatch-btn {
+  width: 58px;
+  height: 58px;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  padding: 0;
+  background: #fff;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.swatch-btn:hover {
+  transform: translateY(-1px);
+}
+
+.swatch-btn img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.swatch-btn.is-active {
+  border-color: var(--brand);
+  box-shadow: 0 0 0 3px var(--brand-shadow);
+}
+
+.btn-brand {
+  background: var(--brand);
+  border-color: var(--brand);
+  color: #fff;
+  font-weight: 600;
+  padding: 0.8rem 1.1rem;
+}
+
+.btn-brand:hover,
+.btn-brand:focus {
+  background: var(--brand);
+  border-color: var(--brand);
+  color: #fff;
+  filter: brightness(0.96);
+}
+
+.integration-notes code {
+  color: var(--brand);
+}
+
+.inquiry-modal {
+  border: 0;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 24px 60px rgba(17, 24, 39, 0.2);
+}
+
+@media (max-width: 991.98px) {
+  .product-main-swiper .swiper-button-prev,
+  .product-main-swiper .swiper-button-next {
+    width: 42px;
+    height: 42px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .feature-panel,
+  .integration-notes {
+    padding: 1rem;
+  }
+
+  .swatch-btn {
+    width: 54px;
+    height: 54px;
+  }
+}
