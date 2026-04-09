@@ -357,5 +357,4 @@ https://your-username.github.io/product-detail-swatch-gallery-demo/
 
 ## License
 
-You can use this project as a personal demo, client prototype, or development starter.
-Add your own license if you want to publish it publicly.
+This project is licensed under the MIT License.
